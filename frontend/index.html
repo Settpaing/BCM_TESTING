@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User CRUD Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>User Management Form</h1>
+
+    <form id="userForm">
+        <input type="hidden" id="userId">
+        <div>
+            <label>Name:</label>
+            <input type="text" id="name" required>
+        </div>
+        <div>
+            <label>Email:</label>
+            <input type="email" id="email" required>
+        </div>
+        <div>
+            <label>Phone:</label>
+            <input type="text" id="phone" required>
+        </div>
+        <div>
+            <label>Country:</label>
+            <select id="country">
+    			<option value="">-- Select a country --</option>
+    			<option value="myanmar">Myanmar</option>
+    			<option value="thailand">Thailand</option>
+    			<option value="singapore">Singapore</option>
+			</select>
+        </div>
+        <button type="submit" id="saveBtn">Save</button>
+        <button type="button" id="resetBtn">Reset</button>
+    </form>
+
+    <hr>
+
+    <h2>User List</h2>
+    <ul id="userList"></ul>
+
+    <script src="app.js" type="module"></script>
+</body>
+</html>
